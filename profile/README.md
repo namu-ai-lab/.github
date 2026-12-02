@@ -1,56 +1,56 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="namu-github-en-kola.png">
-  <img alt="Namu. AI that speaks our languages." src="namu-github-en.png">
+  <source media="(prefers-color-scheme: dark)" srcset="namu-github-fr-kola.png">
+  <img alt="Namu. L’IA qui parle nos langues." src="namu-github-fr.png">
 </picture>
 
 <p align="center">
-  <a href="https://www.namuai-lab.com">namuai-lab.com</a> &nbsp;·&nbsp;
-  <a href="https://developers.namuai-lab.com">Developers</a> &nbsp;·&nbsp;
-  <a href="https://github.com/namu-ai-lab/community">Community</a> &nbsp;·&nbsp;
-  <a href="https://github.com/namu-ai-lab/.github/blob/main/profile/README.fr.md">Français</a>
+  <a href="https://www.namuai-lab.com/fr">namuai-lab.com</a> &nbsp;·&nbsp;
+  <a href="https://developers.namuai-lab.com">Développeurs</a> &nbsp;·&nbsp;
+  <a href="https://github.com/namu-ai-lab/community">Communauté</a> &nbsp;·&nbsp;
+  <a href="https://github.com/namu-ai-lab/.github/blob/main/profile/README.en.md">English</a>
 </p>
 
-Namu AI Lab is the research unit of Namu. We build speech AI that can hear, speak, translate and converse in the languages of the Sahel.
+Namu AI Lab est l’unité de recherche de Namu. Nous construisons une IA de la parole qui entend, parle, traduit et converse dans les langues du Sahel.
 
-**Hausa · Zarma · Fulfulde · Kanuri · Tamasheq · French**
+**Hausa · Zarma · Peul · Kanouri · Tamasheq · Français**
 
-### Try it
+### L’essayer
 
-Talk to Namu on [namuai-lab.com](https://www.namuai-lab.com). It is an early preview, so it can be wrong. When it gets a word wrong, [tell us](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml).
+Parlez à Namu sur [namuai-lab.com](https://www.namuai-lab.com/fr). C’est une première version : elle peut se tromper. Quand elle se trompe sur un mot, [dites-le-nous](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml).
 
-### Build with it
+### Construire avec
 
 ```bash
-pip install namu-ai      # or: npm install namu-ai
+pip install namu-ai      # ou : npm install namu-ai
 ```
 
 ```python
 from namu import Namu
 
-client = Namu()  # reads NAMU_API_KEY
+client = Namu()  # lit NAMU_API_KEY
 
 audio = client.speech("Sannu da zuwa! Muna farin cikin jin muryarku.", voice="nadia")
-open("welcome.wav", "wb").write(audio)
+open("bienvenue.wav", "wb").write(audio)
 ```
 
-Guides and the API reference are on [developers.namuai-lab.com](https://developers.namuai-lab.com).
+Les guides et la référence de l’API sont sur [developers.namuai-lab.com](https://developers.namuai-lab.com) (en anglais).
 
-### Take part
-
-| | |
-| --- | --- |
-| **Lend your voice** | Record your language on [Ma voix compte](https://contribuer.namuai-lab.com) |
-| **Report a mistake** | [Tell us](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml) what Namu misheard, mispronounced or translated wrong |
-| **Ask for a language** | [Ask us](https://github.com/namu-ai-lab/community/issues/new?template=language.yml) for one we do not cover yet |
-| **Talk with us** | Questions and ideas in [Discussions](https://github.com/namu-ai-lab/community/discussions) |
-| **Follow** | [WhatsApp community](https://chat.whatsapp.com/FT7S4XYFWTbB8yqZ5YzpWV) · [LinkedIn](https://www.linkedin.com/company/namu-a) · [X](https://x.com/namuai) · [Instagram](https://www.instagram.com/namuai.inc) |
-
-### Repositories
+### Participer
 
 | | |
 | --- | --- |
-| [community](https://github.com/namu-ai-lab/community) | Questions, ideas and reports from everyone who uses Namu |
-| [namu-sdks](https://github.com/namu-ai-lab/namu-sdks) | The Python and JavaScript libraries for the Namu API |
-| [developer-docs](https://github.com/namu-ai-lab/developer-docs) | The source of developers.namuai-lab.com |
+| **Prêter votre voix** | Enregistrez votre langue sur [Ma voix compte](https://contribuer.namuai-lab.com) |
+| **Signaler une erreur** | [Dites-nous](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml) ce que Namu a mal entendu, mal prononcé ou mal traduit |
+| **Demander une langue** | [Demandez-nous](https://github.com/namu-ai-lab/community/issues/new?template=language.yml) une langue que nous ne couvrons pas encore |
+| **Échanger avec nous** | Questions et idées dans les [Discussions](https://github.com/namu-ai-lab/community/discussions) |
+| **Nous suivre** | [Communauté WhatsApp](https://chat.whatsapp.com/FT7S4XYFWTbB8yqZ5YzpWV) · [LinkedIn](https://www.linkedin.com/company/namu-a) · [X](https://x.com/namuai) · [Instagram](https://www.instagram.com/namuai.inc) |
 
-<sub>Namu means “ours” in Hausa.</sub>
+### Dépôts
+
+| | |
+| --- | --- |
+| [community](https://github.com/namu-ai-lab/community) | Questions, idées et signalements de tous ceux qui utilisent Namu |
+| [namu-sdks](https://github.com/namu-ai-lab/namu-sdks) | Les bibliothèques Python et JavaScript de l’API Namu |
+| [developer-docs](https://github.com/namu-ai-lab/developer-docs) | La source de developers.namuai-lab.com |
+
+<sub>« Namu » veut dire « à nous » en hausa.</sub>
