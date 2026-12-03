@@ -52,5 +52,3 @@ Les guides et la référence de l’API sont sur [developers.namuai-lab.com](htt
 | [community](https://github.com/namu-ai-lab/community) | Questions, idées et signalements de tous ceux qui utilisent Namu |
 | [namu-sdks](https://github.com/namu-ai-lab/namu-sdks) | Les bibliothèques Python et JavaScript de l’API Namu |
 | [developer-docs](https://github.com/namu-ai-lab/developer-docs) | La source de developers.namuai-lab.com |
-
-<sub>« Namu » veut dire « à nous » en hausa.</sub>
