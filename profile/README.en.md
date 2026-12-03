@@ -43,7 +43,7 @@ Guides and the API reference are on [developers.namuai-lab.com](https://develope
 | **Report a mistake** | [Tell us](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml) what Namu misheard, mispronounced or translated wrong |
 | **Ask for a language** | [Ask us](https://github.com/namu-ai-lab/community/issues/new?template=language.yml) for one we do not cover yet |
 | **Talk with us** | Questions and ideas in [Discussions](https://github.com/namu-ai-lab/community/discussions) |
-| **Follow** | [WhatsApp community](https://chat.whatsapp.com/FT7S4XYFWTbB8yqZ5YzpWV) · [LinkedIn](https://www.linkedin.com/company/namu-a) · [X](https://x.com/namuai) · [Instagram](https://www.instagram.com/namuai.inc) |
+| **Follow** | [WhatsApp community](https://chat.whatsapp.com/FT7S4XYFWTbB8yqZ5YzpWV) · [LinkedIn](https://www.linkedin.com/company/namuailab) · [X](https://x.com/namuai) · [Instagram](https://www.instagram.com/namuai.lab/) |
 
 ### Repositories
 
