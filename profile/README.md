@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.namuai-lab.com/fr">namuai-lab.com</a> &nbsp;·&nbsp;
+  <a href="https://namu.ne/fr">namu.ne</a> &nbsp;·&nbsp;
   <a href="https://developers.namuai-lab.com">Développeurs</a> &nbsp;·&nbsp;
   <a href="https://github.com/namu-ai-lab/community">Communauté</a> &nbsp;·&nbsp;
   <a href="https://github.com/namu-ai-lab/.github/blob/main/profile/README.en.md">English</a>
@@ -16,7 +16,7 @@ Namu AI Lab est l’unité de recherche de Namu. Nous construisons une IA de la 
 
 ### L’essayer
 
-Parlez à Namu sur [namuai-lab.com](https://www.namuai-lab.com/fr). C’est une première version : elle peut se tromper. Quand elle se trompe sur un mot, [dites-le-nous](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml).
+Parlez à Namu sur [namu.ne](https://namu.ne/fr). C’est une première version : elle peut se tromper. Quand elle se trompe sur un mot, [dites-le-nous](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml).
 
 ### Construire avec
 
