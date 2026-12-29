@@ -39,7 +39,7 @@ Guides and the API reference are on [developers.namuai-lab.com](https://develope
 
 | | |
 | --- | --- |
-| **Lend your voice** | Record your language on [Ma voix compte](https://contribuer.namuai-lab.com) |
+| **Lend your voice** | Record your language on [Ma voix compte](https://contribuer.namu.ne) |
 | **Report a mistake** | [Tell us](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml) what Namu misheard, mispronounced or translated wrong |
 | **Ask for a language** | [Ask us](https://github.com/namu-ai-lab/community/issues/new?template=language.yml) for one we do not cover yet |
 | **Talk with us** | Questions and ideas in [Discussions](https://github.com/namu-ai-lab/community/discussions) |
