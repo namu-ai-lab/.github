@@ -8,7 +8,7 @@ Français · [English](#getting-help)
 | Un bug dans les SDK | [Issues de namu-sdks](https://github.com/namu-ai-lab/namu-sdks/issues) |
 | Namu s’est trompé sur un mot | [Signaler une erreur](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml) |
 | Votre compte ou votre clé d’API | [contact@namuai.org](mailto:contact@namuai.org) |
-| Travailler avec Namu en tant qu’organisation | [namuai-lab.com/fr/organisations](https://www.namuai-lab.com/fr/organisations) |
+| Travailler avec Namu en tant qu’organisation | [namu.ne/fr/organisations](https://namu.ne/fr/organisations) |
 | Un problème de sécurité | [Le signaler en privé](SECURITY.md) |
 
 ---
@@ -21,5 +21,5 @@ Français · [English](#getting-help)
 | A bug in the SDKs | [namu-sdks issues](https://github.com/namu-ai-lab/namu-sdks/issues) |
 | Namu got a word wrong | [Report a mistake](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml) |
 | Your account or your API key | [contact@namuai.org](mailto:contact@namuai.org) |
-| Working with Namu as an organisation | [namuai-lab.com/organisations](https://www.namuai-lab.com/organisations) |
+| Working with Namu as an organisation | [namu.ne/organisations](https://namu.ne/organisations) |
 | A security problem | [Report it privately](SECURITY.md) |

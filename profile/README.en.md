@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.namuai-lab.com">namuai-lab.com</a> &nbsp;·&nbsp;
+  <a href="https://namu.ne">namu.ne</a> &nbsp;·&nbsp;
   <a href="https://developers.namuai-lab.com">Developers</a> &nbsp;·&nbsp;
   <a href="https://github.com/namu-ai-lab/community/blob/main/README.en.md">Community</a> &nbsp;·&nbsp;
   <a href="https://github.com/namu-ai-lab">Français</a>
@@ -16,7 +16,7 @@ Namu AI Lab is the research unit of Namu. We build speech AI that can hear, spea
 
 ### Try it
 
-Talk to Namu on [namuai-lab.com](https://www.namuai-lab.com). It is an early preview, so it can be wrong. When it gets a word wrong, [tell us](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml).
+Talk to Namu on [namu.ne](https://namu.ne). It is an early preview, so it can be wrong. When it gets a word wrong, [tell us](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml).
 
 ### Build with it
 
